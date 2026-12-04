@@ -42,13 +42,13 @@ Management-plane UI (private beta)
 <td>
 
 <b>[wazoo-client-ts](https://github.com/wazootech/wazoo-client-ts)</b><br>
-[`@wazoo/client`](https://jsr.io/@wazoo/client) — Management-plane TypeScript SDK
+[`@wazootech/client`](https://www.npmjs.com/package/@wazootech/client) — Management-plane TypeScript SDK
 
 </td>
 <td>
 
 <b>[worlds-client-ts](https://github.com/wazootech/worlds-client-ts)</b><br>
-[`@worlds/client`](https://jsr.io/@worlds/client) — Generated data-plane HTTP client
+[`@wazootech/worlds-client`](https://www.npmjs.com/package/@wazootech/worlds-client) — Generated data-plane HTTP client
 
 </td>
 </tr>
@@ -56,13 +56,13 @@ Management-plane UI (private beta)
 <td>
 
 <b>[worlds-sdk-ts](https://github.com/wazootech/worlds-sdk-ts)</b><br>
-[`@worlds/sdk`](https://jsr.io/@worlds/sdk) — Embeddable Worlds SDK (in-process graph ops)
+[`@wazootech/worlds-sdk`](https://www.npmjs.com/package/@wazootech/worlds-sdk) — Embeddable Worlds SDK (in-process graph ops)
 
 </td>
 <td>
 
 <b>[sparql-engine](https://github.com/wazootech/sparql-engine)</b><br>
-[`@wazoo/sparql-engine`](https://jsr.io/@wazoo/sparql-engine) — Zero-dependency SPARQL 1.1/1.2 engine
+[`@wazootech/sparql-engine`](https://www.npmjs.com/package/@wazootech/sparql-engine) — Zero-dependency SPARQL 1.1/1.2 engine
 
 </td>
 </tr>
@@ -70,13 +70,13 @@ Management-plane UI (private beta)
 <td>
 
 <b>[worlds-kit](https://github.com/wazootech/worlds-kit)</b><br>
-[`@wazoo/worlds-kit`](https://www.npmjs.com/package/@wazoo/worlds-kit) — RDF-native React composition framework
+[`@wazootech/worlds-kit`](https://www.npmjs.com/package/@wazootech/worlds-kit) — RDF-native React composition framework
 
 </td>
 <td>
 
 <b>[wazoo-tools](https://github.com/wazootech/wazoo-tools)</b><br>
-[`@wazoo/tools`](https://jsr.io/@wazoo/tools) — Vercel AI SDK tools for Worlds knowledge graphs
+[`@wazootech/tools`](https://www.npmjs.com/package/@wazootech/tools) — Vercel AI SDK tools for Worlds knowledge graphs
 
 </td>
 </tr>
@@ -89,13 +89,13 @@ Management-plane UI (private beta)
 <td>
 
 <b>[worlds-libsql](https://github.com/wazootech/worlds-libsql)</b><br>
-[`@worlds/libsql`](https://jsr.io/@worlds/libsql) — libSQL/Turso adapter
+[`@wazootech/worlds-libsql`](https://www.npmjs.com/package/@wazootech/worlds-libsql) — libSQL/Turso adapter
 
 </td>
 <td>
 
 <b>[worlds-postgres](https://github.com/wazootech/worlds-postgres)</b><br>
-[`@worlds/postgres`](https://jsr.io/@worlds/postgres) — PostgreSQL adapter
+[`@wazootech/worlds-postgres`](https://www.npmjs.com/package/@wazootech/worlds-postgres) — PostgreSQL adapter
 
 </td>
 </tr>
@@ -103,13 +103,13 @@ Management-plane UI (private beta)
 <td>
 
 <b>[worlds-sqlite](https://github.com/wazootech/worlds-sqlite)</b><br>
-[`@worlds/sqlite`](https://jsr.io/@worlds/sqlite) — Local SQLite adapter
+[`@wazootech/worlds-sqlite`](https://www.npmjs.com/package/@wazootech/worlds-sqlite) — Local SQLite adapter
 
 </td>
 <td>
 
 <b>[worlds-cloudflare](https://github.com/wazootech/worlds-cloudflare)</b><br>
-[`@worlds/cloudflare`](https://jsr.io/@worlds/cloudflare) — Cloudflare D1 adapter
+[`@wazootech/worlds-cloudflare`](https://www.npmjs.com/package/@wazootech/worlds-cloudflare) — Cloudflare D1 adapter
 
 </td>
 </tr>
@@ -117,7 +117,7 @@ Management-plane UI (private beta)
 <td>
 
 <b>[worlds-indexeddb](https://github.com/wazootech/worlds-indexeddb)</b><br>
-[`@worlds/indexeddb`](https://jsr.io/@worlds/indexeddb) — Browser IndexedDB adapter
+[`@wazootech/worlds-indexeddb`](https://www.npmjs.com/package/@wazootech/worlds-indexeddb) — Browser IndexedDB adapter
 
 </td>
 <td>
@@ -172,7 +172,7 @@ Command-line client for the Wazoo platform
 <td>
 
 <b>[workspace-cli](https://github.com/wazootech/workspace-cli)</b><br>
-[`@wazoo/workspace`](https://jsr.io/@wazoo/workspace) — Git-native multi-repo workspace CLI
+[`@wazootech/workspace`](https://www.npmjs.com/package/@wazootech/workspace) — Git-native multi-repo workspace CLI
 
 </td>
 </tr>
@@ -200,7 +200,7 @@ Protocol and spec for linked data through Markdown documents
 <td>
 
 <b>[linked-markdown-ts](https://github.com/wazootech/linked-markdown-ts)</b><br>
-[`@wazoo/linked-markdown`](https://jsr.io/@wazoo/linked-markdown) — TypeScript implementation
+[`@wazootech/linked-markdown`](https://www.npmjs.com/package/@wazootech/linked-markdown) — TypeScript implementation
 
 </td>
 </tr>
