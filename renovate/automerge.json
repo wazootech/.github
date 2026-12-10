@@ -25,6 +25,34 @@
       "matchRepositories": ["wazootech/wazoo-api", "wazootech/wazoo-console", "wazootech/worlds-api"],
       "matchDepTypes": ["dependencies", "peerDependencies", "optionalDependencies"],
       "automerge": false
+    },
+    {
+      "description": "Never automerge in repos where a merge to main deploys to production or publishes a package. Covers every update type, including lock file maintenance and the package manager.",
+      "matchRepositories": [
+        "wazootech/agents-md",
+        "wazootech/data",
+        "wazootech/docs.wazoo.dev",
+        "wazootech/linked-markdown",
+        "wazootech/linked-markdown-ts",
+        "wazootech/memory",
+        "wazootech/memsdk",
+        "wazootech/reasoner",
+        "wazootech/sparql-engine",
+        "wazootech/wazoo-api",
+        "wazootech/wazoo-console",
+        "wazootech/wazoo-diagrams",
+        "wazootech/wazoo-tools",
+        "wazootech/wazoo.dev",
+        "wazootech/wiki",
+        "wazootech/workspace-cli",
+        "wazootech/worlds-api",
+        "wazootech/worlds-cloudflare",
+        "wazootech/worlds-indexeddb",
+        "wazootech/worlds-kit",
+        "wazootech/worlds-postgres",
+        "wazootech/worlds-sdk-ts"
+      ],
+      "automerge": false
     }
   ]
 }
