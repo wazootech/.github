@@ -1,0 +1,30 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Renovate merges patch updates and dev tools on its own once checks pass. Runtime dependencies of deployed services wait for a person.",
+  "platformAutomerge": false,
+  "packageRules": [
+    {
+      "description": "Patch, pin and digest updates",
+      "matchUpdateTypes": ["patch", "pin", "pinDigest", "digest"],
+      "automerge": true
+    },
+    {
+      "description": "Dev tools: dev dependencies and the package manager",
+      "matchDepTypes": ["devDependencies", "packageManager"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true
+    },
+    {
+      "description": "Dev tools: GitHub Actions",
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["minor", "patch", "pin", "pinDigest", "digest"],
+      "automerge": true
+    },
+    {
+      "description": "Runtime dependencies of deployed services wait for a person",
+      "matchRepositories": ["wazootech/wazoo-api", "wazootech/wazoo-console", "wazootech/worlds-api"],
+      "matchDepTypes": ["dependencies", "peerDependencies", "optionalDependencies"],
+      "automerge": false
+    }
+  ]
+}
