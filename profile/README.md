@@ -41,13 +41,13 @@ Management-plane UI (private beta)
 <tr>
 <td>
 
-<b>[wazoo-client-ts](https://github.com/wazootech/wazoo-client-ts)</b><br>
+<b>[wazoo-client-ts](https://github.com/wazootech-archive/wazoo-client-ts)</b><br>
 [`@wazootech/client`](https://www.npmjs.com/package/@wazootech/client) — Management-plane TypeScript SDK
 
 </td>
 <td>
 
-<b>[worlds-client-ts](https://github.com/wazootech/worlds-client-ts)</b><br>
+<b>[worlds-client-ts](https://github.com/wazootech-archive/worlds-client-ts)</b><br>
 [`@wazootech/worlds-client`](https://www.npmjs.com/package/@wazootech/worlds-client) — Generated data-plane HTTP client
 
 </td>
@@ -152,7 +152,7 @@ Worlds-backed adapter for memsdk (WIP)
 </td>
 <td>
 
-<b>[wazoo-memorybench](https://github.com/wazootech/wazoo-memorybench)</b><br>
+<b>[wazoo-memorybench](https://github.com/wazootech-archive/wazoo-memorybench)</b><br>
 Pluggable benchmarking framework for memory and context systems
 
 </td>
@@ -226,7 +226,7 @@ Comment Shell — run shell commands from inside code comments
 <tr>
 <td>
 
-<b>[wazoo-skills](https://github.com/wazootech/wazoo-skills)</b><br>
+<b>[wazoo-skills](https://github.com/wazootech-archive/wazoo-skills)</b><br>
 Agent skills for coding agents (Claude Code, Cursor, OpenCode, Gemini)
 
 </td>
@@ -245,7 +245,7 @@ Semantic company brain — version-controlled wiki for strategy and operations
 </td>
 <td>
 
-<b>[worlds-vps](https://github.com/wazootech/worlds-vps)</b><br>
+<b>[worlds-vps](https://github.com/wazootech-archive/worlds-vps)</b><br>
 VPS deployment (dormant — Docker story moved to wazoo-docker)
 
 </td>
@@ -253,7 +253,7 @@ VPS deployment (dormant — Docker story moved to wazoo-docker)
 <tr>
 <td>
 
-<b>[wazoo-e2e (archived)](https://github.com/wazootech/wazoo-e2e)</b><br>
+<b>[wazoo-e2e (archived)](https://github.com/wazootech-archive/wazoo-e2e)</b><br>
 Archived: platform smoke QA moved to wazoo-api
 
 </td>
@@ -267,7 +267,7 @@ E2E compatibility tests for the memsdk ecosystem
 <tr>
 <td>
 
-<b>[wazoo-docker](https://github.com/wazootech/wazoo-docker)</b><br>
+<b>[wazoo-docker](https://github.com/wazootech-archive/wazoo-docker)</b><br>
 Official Docker story: local dev stacks and SDK backend images
 
 </td>
