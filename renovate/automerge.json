@@ -1,6 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "description": "Renovate merges patch updates and dev tools on its own once checks pass. Runtime dependencies of deployed services wait for a person.",
+  "extends": ["github>wazootech/.github//renovate/weekly"],
   "platformAutomerge": false,
   "packageRules": [
     {
