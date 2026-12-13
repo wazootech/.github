@@ -6,6 +6,9 @@ sources:
   # The Wazoo Platform Big Picture board.
   - project: 2
     status: [Todo, In Progress]
+    # Show P0 and P1 first, then the rest as they load; every open item fits under the limit.
+    first: [P0, P1]
+    limit: 1000
   # Pull requests waiting on whoever is signed in.
   - search: org:wazootech is:pr is:open review-requested:@me
     limit: 50
