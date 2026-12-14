@@ -159,6 +159,8 @@ Pluggable benchmarking framework for memory and context systems
 </tr>
 </table>
 
+Evals Sponsored by [The Little AI Company](The Little AI Company)
+
 ## Tools & CLI
 
 <table>
