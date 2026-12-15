@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "Renovate opens update PRs once a week, on Monday before 6am Pacific, and groups non-major updates. Updates that automerge and updates that wait for a person go in separate groups, so a grouped PR automerges only when every update in it would automerge on its own.",
+  "description": "Renovate opens update PRs once a week, on Monday before 6am Pacific, and groups non-major updates. Updates that automerge and updates that wait for a person go in separate groups, so a grouped PR automerges only when every update in it would automerge on its own. The automerge group's branch is renovate/all-non-major-automerge, because Cloudflare Workers Builds can't build a branch whose name has parentheses.",
   "timezone": "America/Los_Angeles",
   "schedule": ["before 6am on monday"],
   "lockFileMaintenance": {
@@ -15,19 +15,22 @@
     {
       "description": "Group non-major updates that automerge on their own: patch, pin and digest updates",
       "matchUpdateTypes": ["patch", "pin", "pinDigest", "digest"],
-      "groupName": "all non-major dependencies (automerge)"
+      "groupName": "all non-major dependencies (automerge)",
+      "groupSlug": "all-non-major-automerge"
     },
     {
       "description": "Group non-major updates that automerge on their own: dev dependencies and the package manager",
       "matchDepTypes": ["devDependencies", "packageManager"],
       "matchUpdateTypes": ["minor", "patch"],
-      "groupName": "all non-major dependencies (automerge)"
+      "groupName": "all non-major dependencies (automerge)",
+      "groupSlug": "all-non-major-automerge"
     },
     {
       "description": "Group non-major updates that automerge on their own: GitHub Actions",
       "matchManagers": ["github-actions"],
       "matchUpdateTypes": ["minor", "patch", "pin", "pinDigest", "digest"],
-      "groupName": "all non-major dependencies (automerge)"
+      "groupName": "all non-major dependencies (automerge)",
+      "groupSlug": "all-non-major-automerge"
     },
     {
       "description": "Runtime dependencies of deployed services wait for a person, so keep them out of the automerge group",
