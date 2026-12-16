@@ -38,6 +38,14 @@
       "matchDepTypes": ["dependencies", "peerDependencies", "optionalDependencies"],
       "matchUpdateTypes": ["minor", "patch", "pin", "pinDigest", "digest"],
       "groupName": "all non-major dependencies"
+    },
+    {
+      "description": "Our own @wazootech packages: raise each range's floor to the new release, at any time, in one PR per repo, so a range never allows an older version nobody tested",
+      "matchPackageNames": ["@wazootech/**"],
+      "rangeStrategy": "bump",
+      "schedule": ["at any time"],
+      "groupName": "wazootech packages",
+      "groupSlug": "wazootech-packages"
     }
   ]
 }
