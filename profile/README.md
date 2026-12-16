@@ -29,7 +29,7 @@ Data plane: search, SPARQL, import, export
 <td>
 
 <b>[wazoo-console](https://github.com/wazootech/wazoo-console)</b><br>
-Management-plane UI (private beta)
+Management-plane UI (alpha)
 
 </td>
 </tr>
@@ -291,4 +291,4 @@ All projects: [docs.wazoo.dev/projects](https://docs.wazoo.dev/projects)
 
 [Discord](https://discord.gg/wpaavgRMAE) · [X/Twitter](https://x.com/wazootech) · [LinkedIn](https://www.linkedin.com/company/wazootech/) · [Instagram](https://www.instagram.com/wazootech/)
 
-[Request access](https://forms.gle/Se2rd3Znsr4S7Xz56) to the private beta
+[Request access](https://forms.gle/Se2rd3Znsr4S7Xz56) to the alpha
