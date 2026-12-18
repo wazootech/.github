@@ -42,15 +42,11 @@
         "wazootech/wazoo-api",
         "wazootech/wazoo-console",
         "wazootech/wazoo-diagrams",
-        "wazootech/wazoo-tools",
         "wazootech/wazoo.dev",
         "wazootech/wiki",
         "wazootech/workspace-cli",
         "wazootech/worlds-api",
-        "wazootech/worlds-cloudflare",
-        "wazootech/worlds-indexeddb",
         "wazootech/worlds-kit",
-        "wazootech/worlds-postgres",
         "wazootech/worlds-sdk-ts"
       ],
       "automerge": false

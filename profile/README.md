@@ -75,7 +75,7 @@ Management-plane UI (alpha)
 </td>
 <td>
 
-<b>[wazoo-tools](https://github.com/wazootech/wazoo-tools)</b><br>
+<b>[wazoo-tools](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/tools)</b><br>
 [`@wazootech/tools`](https://www.npmjs.com/package/@wazootech/tools) — Vercel AI SDK tools for Worlds knowledge graphs
 
 </td>
@@ -88,13 +88,13 @@ Management-plane UI (alpha)
 <tr>
 <td>
 
-<b>[worlds-libsql](https://github.com/wazootech/worlds-libsql)</b><br>
+<b>[worlds-libsql](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/libsql)</b><br>
 [`@wazootech/worlds-libsql`](https://www.npmjs.com/package/@wazootech/worlds-libsql) — libSQL/Turso adapter
 
 </td>
 <td>
 
-<b>[worlds-postgres](https://github.com/wazootech/worlds-postgres)</b><br>
+<b>[worlds-postgres](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/postgres)</b><br>
 [`@wazootech/worlds-postgres`](https://www.npmjs.com/package/@wazootech/worlds-postgres) — PostgreSQL adapter
 
 </td>
@@ -102,13 +102,13 @@ Management-plane UI (alpha)
 <tr>
 <td>
 
-<b>[worlds-sqlite](https://github.com/wazootech/worlds-sqlite)</b><br>
+<b>[worlds-sqlite](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/sqlite)</b><br>
 [`@wazootech/worlds-sqlite`](https://www.npmjs.com/package/@wazootech/worlds-sqlite) — Local SQLite adapter
 
 </td>
 <td>
 
-<b>[worlds-cloudflare](https://github.com/wazootech/worlds-cloudflare)</b><br>
+<b>[worlds-cloudflare](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/cloudflare)</b><br>
 [`@wazootech/worlds-cloudflare`](https://www.npmjs.com/package/@wazootech/worlds-cloudflare) — Cloudflare D1 adapter
 
 </td>
@@ -116,7 +116,7 @@ Management-plane UI (alpha)
 <tr>
 <td>
 
-<b>[worlds-indexeddb](https://github.com/wazootech/worlds-indexeddb)</b><br>
+<b>[worlds-indexeddb](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/indexeddb)</b><br>
 [`@wazootech/worlds-indexeddb`](https://www.npmjs.com/package/@wazootech/worlds-indexeddb) — Browser IndexedDB adapter
 
 </td>
