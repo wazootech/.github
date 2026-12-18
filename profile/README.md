@@ -138,20 +138,6 @@ Portable AI memory SDK (Supermemory-compatible interface)
 </td>
 <td>
 
-<b>[memsdk-letta](https://github.com/wazootech/memsdk-letta)</b><br>
-Letta-backed adapter for memsdk
-
-</td>
-</tr>
-<tr>
-<td>
-
-<b>[memsdk-worlds](https://github.com/wazootech/memsdk-worlds)</b><br>
-Worlds-backed adapter for memsdk (WIP)
-
-</td>
-<td>
-
 <b>[wazoobench](https://github.com/wazootech/wazoobench)</b><br>
 Memory-lift benchmark: held-out tasks, pass@1 with and without memory
 
