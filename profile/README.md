@@ -152,8 +152,8 @@ Worlds-backed adapter for memsdk (WIP)
 </td>
 <td>
 
-<b>[wazoo-memorybench](https://github.com/wazootech-archive/wazoo-memorybench)</b><br>
-Pluggable benchmarking framework for memory and context systems
+<b>[wazoobench](https://github.com/wazootech/wazoobench)</b><br>
+Memory-lift benchmark: held-out tasks, pass@1 with and without memory
 
 </td>
 </tr>
