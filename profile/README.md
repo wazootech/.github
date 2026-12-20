@@ -88,20 +88,6 @@ Management-plane UI (alpha)
 <tr>
 <td>
 
-<b>[worlds-libsql](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/libsql)</b><br>
-[`@wazootech/worlds-libsql`](https://www.npmjs.com/package/@wazootech/worlds-libsql) — libSQL/Turso adapter
-
-</td>
-<td>
-
-<b>[worlds-postgres](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/postgres)</b><br>
-[`@wazootech/worlds-postgres`](https://www.npmjs.com/package/@wazootech/worlds-postgres) — PostgreSQL adapter
-
-</td>
-</tr>
-<tr>
-<td>
-
 <b>[worlds-sqlite](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/sqlite)</b><br>
 [`@wazootech/worlds-sqlite`](https://www.npmjs.com/package/@wazootech/worlds-sqlite) — Local SQLite adapter
 
@@ -110,17 +96,6 @@ Management-plane UI (alpha)
 
 <b>[worlds-cloudflare](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/cloudflare)</b><br>
 [`@wazootech/worlds-cloudflare`](https://www.npmjs.com/package/@wazootech/worlds-cloudflare) — Cloudflare D1 adapter
-
-</td>
-</tr>
-<tr>
-<td>
-
-<b>[worlds-indexeddb](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/indexeddb)</b><br>
-[`@wazootech/worlds-indexeddb`](https://www.npmjs.com/package/@wazootech/worlds-indexeddb) — Browser IndexedDB adapter
-
-</td>
-<td>
 
 </td>
 </tr>
