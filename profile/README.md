@@ -190,8 +190,8 @@ Live board of who is working on which GitHub work item
 </td>
 <td>
 
-<b>[agents-md](https://github.com/wazootech/agents-md)</b><br>
-Static wizard that turns a few answers into an opinionated `AGENTS.md`
+<b>[botfile](https://github.com/wazootech/botfile)</b><br>
+Canonical JSON Schema and manifest specification for AI bots and agents
 
 </td>
 </tr>
@@ -211,6 +211,14 @@ Wazoo's official company website
 
 <b>[blog.wazoo.dev](https://github.com/wazootech/blog.wazoo.dev)</b><br>
 Wazoo's official blog
+
+</td>
+</tr>
+<tr>
+<td>
+
+<b>[agents-md](https://github.com/wazootech/agents-md)</b><br>
+Static wizard that turns a few answers into an opinionated `AGENTS.md`
 
 </td>
 </tr>
