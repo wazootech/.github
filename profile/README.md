@@ -32,6 +32,20 @@ Data plane: search, SPARQL, import, export
 Management-plane UI (alpha)
 
 </td>
+<td>
+
+<b>[wazoo-cli](https://github.com/wazootech/wazoo-cli)</b><br>
+Command-line client for the Wazoo platform
+
+</td>
+</tr>
+<tr>
+<td>
+
+<b>[wazoo-twins](https://github.com/wazootech/wazoo-twins)</b><br>
+Personal assistant super-agent orchestrated over shared Worlds context
+
+</td>
 </tr>
 </table>
 
@@ -77,6 +91,20 @@ Management-plane UI (alpha)
 
 <b>[wazoo-tools](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/tools)</b><br>
 [`@wazootech/tools`](https://www.npmjs.com/package/@wazootech/tools) — Vercel AI SDK tools for Worlds knowledge graphs
+
+</td>
+</tr>
+<tr>
+<td>
+
+<b>[reasoner](https://github.com/wazootech/reasoner)</b><br>
+[`@wazootech/reasoner`](https://www.npmjs.com/package/@wazootech/reasoner) — OWL 2 RL reasoner over RDF/JS quad stores
+
+</td>
+<td>
+
+<b>[computer](https://github.com/wazootech/computer)</b><br>
+[`@wazootech/computer`](https://www.npmjs.com/package/@wazootech/computer) — Open source, platform-agnostic runtime for team AI agents
 
 </td>
 </tr>
@@ -128,28 +156,14 @@ Evals Sponsored by [The Little AI Company](https://littleaicompany.com/)
 <tr>
 <td>
 
-<b>[wazoo-cli](https://github.com/wazootech/wazoo-cli)</b><br>
-Command-line client for the Wazoo platform
-
-</td>
-<td>
-
 <b>[workspace-cli](https://github.com/wazootech/workspace-cli)</b><br>
 [`@wazootech/workspace`](https://www.npmjs.com/package/@wazootech/workspace) — Git-native multi-repo workspace CLI
 
 </td>
-</tr>
-<tr>
 <td>
 
 <b>[wiki](https://github.com/wazootech/wiki)</b><br>
 Verifiable, agent-friendly CLI with SHACL validation and SPARQL querying
-
-</td>
-<td>
-
-<b>[wiki-templates](https://github.com/wazootech/wiki-templates)</b><br>
-Starter templates for Wiki CLI (Quartz, Astro, Next.js, Mintlify, and more)
 
 </td>
 </tr>
@@ -162,81 +176,41 @@ Protocol and spec for linked data through Markdown documents
 </td>
 <td>
 
-<b>[linked-markdown-ts](https://github.com/wazootech/linked-markdown-ts)</b><br>
-[`@wazootech/linked-markdown`](https://www.npmjs.com/package/@wazootech/linked-markdown) — TypeScript implementation
+<b>[wstack](https://github.com/wazootech/wstack)</b><br>
+Agent skills for how we build Wazoo
 
 </td>
 </tr>
 <tr>
 <td>
 
-<b>[linked-markdown-py](https://github.com/wazootech/linked-markdown-py)</b><br>
-[`linked-markdown`](https://pypi.org/project/linked-markdown/) — Python implementation
+<b>[wboard](https://github.com/wazootech/wboard)</b><br>
+Live board of who is working on which GitHub work item
 
 </td>
 <td>
 
-<b>[commentsh](https://github.com/EthanThatOneKid/commentsh)</b><br>
-Comment Shell — run shell commands from inside code comments
-
-</td>
-</tr>
-</table>
-
-## Agent Integration
-
-<table>
-<tr>
-<td>
-
-<b>[wazoo-skills](https://github.com/wazootech-archive/wazoo-skills)</b><br>
-Agent skills for coding agents (Claude Code, Cursor, OpenCode, Gemini)
+<b>[agents-md](https://github.com/wazootech/agents-md)</b><br>
+Static wizard that turns a few answers into an opinionated `AGENTS.md`
 
 </td>
 </tr>
 </table>
 
-## Internal
+## Resources
 
 <table>
 <tr>
 <td>
 
-<b>[memory](https://github.com/wazootech/memory)</b><br>
-Semantic company brain — version-controlled wiki for strategy and operations
+<b>[wazoo.dev](https://github.com/wazootech/wazoo.dev)</b><br>
+Wazoo's official company website
 
 </td>
 <td>
 
-<b>[worlds-vps](https://github.com/wazootech-archive/worlds-vps)</b><br>
-VPS deployment (dormant — Docker story moved to wazoo-docker)
-
-</td>
-</tr>
-<tr>
-<td>
-
-<b>[wazoo-e2e (archived)](https://github.com/wazootech-archive/wazoo-e2e)</b><br>
-Archived: platform smoke QA moved to wazoo-api
-
-</td>
-<td>
-
-<b>[memsdk-e2e](https://github.com/wazootech/memsdk-e2e)</b><br>
-E2E compatibility tests for the memsdk ecosystem
-
-</td>
-</tr>
-<tr>
-<td>
-
-<b>[wazoo-docker](https://github.com/wazootech-archive/wazoo-docker)</b><br>
-Official Docker story: local dev stacks and SDK backend images
-
-</td>
-<td>
-
-&nbsp;
+<b>[blog.wazoo.dev](https://github.com/wazootech/blog.wazoo.dev)</b><br>
+Wazoo's official blog
 
 </td>
 </tr>
