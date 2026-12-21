@@ -120,7 +120,7 @@ Memory-lift benchmark: held-out tasks, pass@1 with and without memory
 </tr>
 </table>
 
-Evals Sponsored by [The Little AI Company](The Little AI Company)
+Evals Sponsored by [The Little AI Company](https://littleaicompany.com/)
 
 ## Tools & CLI
 
