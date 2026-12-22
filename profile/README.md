@@ -234,4 +234,4 @@ All projects: [docs.wazoo.dev/projects](https://docs.wazoo.dev/projects)
 
 [Discord](https://discord.gg/wpaavgRMAE) · [X/Twitter](https://x.com/wazootech) · [LinkedIn](https://www.linkedin.com/company/wazootech/) · [Instagram](https://www.instagram.com/wazootech/)
 
-[Request access](https://forms.gle/Se2rd3Znsr4S7Xz56) to the alpha
+[Sign up](https://console.wazoo.dev) for the alpha
