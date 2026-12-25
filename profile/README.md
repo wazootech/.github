@@ -3,7 +3,7 @@
     <img src="https://wazoo.dev/assets/wazoo.svg" alt="Wazoo" width="120" />
   </a>
   <br /><br />
-  <em>World models as a service for AI agents.</em>
+  <em>Wazoo builds verifiable memory for AI agents.</em>
 </p>
 
 # Wazoo
