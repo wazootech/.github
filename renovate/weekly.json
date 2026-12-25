@@ -8,6 +8,12 @@
   },
   "packageRules": [
     {
+      "description": "Look up the JSR standard library packages (npm:@jsr/std__*) on the JSR registry, because npm does not have them",
+      "matchDatasources": ["npm"],
+      "matchPackageNames": ["@jsr/std__**"],
+      "registryUrls": ["https://npm.jsr.io"]
+    },
+    {
       "description": "Group non-major updates that wait for a person",
       "matchUpdateTypes": ["minor", "patch", "pin", "pinDigest", "digest"],
       "groupName": "all non-major dependencies"
