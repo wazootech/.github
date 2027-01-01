@@ -56,13 +56,13 @@ Personal assistant super-agent orchestrated over shared Worlds context
 <td>
 
 <b>[wazoo-client-ts](https://github.com/wazootech-archive/wazoo-client-ts)</b><br>
-[`@wazootech/client`](https://www.npmjs.com/package/@wazootech/client) — Management-plane TypeScript SDK
+[`@wazootech/client`](https://npmx.dev/package/@wazootech/client) — Management-plane TypeScript SDK
 
 </td>
 <td>
 
 <b>[worlds-client-ts](https://github.com/wazootech-archive/worlds-client-ts)</b><br>
-[`@wazootech/worlds-client`](https://www.npmjs.com/package/@wazootech/worlds-client) — Generated data-plane HTTP client
+[`@wazootech/worlds-client`](https://npmx.dev/package/@wazootech/worlds-client) — Generated data-plane HTTP client
 
 </td>
 </tr>
@@ -70,13 +70,13 @@ Personal assistant super-agent orchestrated over shared Worlds context
 <td>
 
 <b>[worlds-sdk-ts](https://github.com/wazootech/worlds-sdk-ts)</b><br>
-[`@wazootech/worlds-sdk`](https://www.npmjs.com/package/@wazootech/worlds-sdk) — Embeddable Worlds SDK (in-process graph ops)
+[`@wazootech/worlds-sdk`](https://npmx.dev/package/@wazootech/worlds-sdk) — Embeddable Worlds SDK (in-process graph ops)
 
 </td>
 <td>
 
 <b>[sparql-engine](https://github.com/wazootech/sparql-engine)</b><br>
-[`@wazootech/sparql-engine`](https://www.npmjs.com/package/@wazootech/sparql-engine) — Zero-dependency SPARQL 1.1/1.2 engine
+[`@wazootech/sparql-engine`](https://npmx.dev/package/@wazootech/sparql-engine) — Zero-dependency SPARQL 1.1/1.2 engine
 
 </td>
 </tr>
@@ -84,13 +84,13 @@ Personal assistant super-agent orchestrated over shared Worlds context
 <td>
 
 <b>[worlds-kit](https://github.com/wazootech/worlds-kit)</b><br>
-[`@wazootech/worlds-kit`](https://www.npmjs.com/package/@wazootech/worlds-kit) — RDF-native React composition framework
+[`@wazootech/worlds-kit`](https://npmx.dev/package/@wazootech/worlds-kit) — RDF-native React composition framework
 
 </td>
 <td>
 
 <b>[wazoo-tools](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/tools)</b><br>
-[`@wazootech/tools`](https://www.npmjs.com/package/@wazootech/tools) — Vercel AI SDK tools for Worlds knowledge graphs
+[`@wazootech/tools`](https://npmx.dev/package/@wazootech/tools) — Vercel AI SDK tools for Worlds knowledge graphs
 
 </td>
 </tr>
@@ -98,13 +98,13 @@ Personal assistant super-agent orchestrated over shared Worlds context
 <td>
 
 <b>[reasoner](https://github.com/wazootech/reasoner)</b><br>
-[`@wazootech/reasoner`](https://www.npmjs.com/package/@wazootech/reasoner) — OWL 2 RL reasoner over RDF/JS quad stores
+[`@wazootech/reasoner`](https://npmx.dev/package/@wazootech/reasoner) — OWL 2 RL reasoner over RDF/JS quad stores
 
 </td>
 <td>
 
 <b>[computer](https://github.com/wazootech/computer)</b><br>
-[`@wazootech/computer`](https://www.npmjs.com/package/@wazootech/computer) — Open source, platform-agnostic runtime for team AI agents
+[`@wazootech/computer`](https://npmx.dev/package/@wazootech/computer) — Open source, platform-agnostic runtime for team AI agents
 
 </td>
 </tr>
@@ -117,13 +117,13 @@ Personal assistant super-agent orchestrated over shared Worlds context
 <td>
 
 <b>[worlds-sqlite](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/sqlite)</b><br>
-[`@wazootech/worlds-sqlite`](https://www.npmjs.com/package/@wazootech/worlds-sqlite) — Local SQLite adapter
+[`@wazootech/worlds-sqlite`](https://npmx.dev/package/@wazootech/worlds-sqlite) — Local SQLite adapter
 
 </td>
 <td>
 
 <b>[worlds-cloudflare](https://github.com/wazootech/worlds-sdk-ts/tree/main/packages/cloudflare)</b><br>
-[`@wazootech/worlds-cloudflare`](https://www.npmjs.com/package/@wazootech/worlds-cloudflare) — Cloudflare D1 adapter
+[`@wazootech/worlds-cloudflare`](https://npmx.dev/package/@wazootech/worlds-cloudflare) — Cloudflare D1 adapter
 
 </td>
 </tr>
@@ -157,7 +157,7 @@ Evals Sponsored by [Jeff Kazzee](https://jeffkazzee.dev/)
 <td>
 
 <b>[workspace-cli](https://github.com/wazootech/workspace-cli)</b><br>
-[`@wazootech/workspace`](https://www.npmjs.com/package/@wazootech/workspace) — Git-native multi-repo workspace CLI
+[`@wazootech/workspace`](https://npmx.dev/package/@wazootech/workspace) — Git-native multi-repo workspace CLI
 
 </td>
 <td>
